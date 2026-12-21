@@ -1689,9 +1689,6 @@ a.contact-tel:hover { text-decoration: underline; }
 
 
 /* ============== SINGLE DOCUMENT + TRANSCRIPT ============== */
-.docs-grid { grid-template-columns: minmax(0, 460px); }
-.doc-item { aspect-ratio: auto; }
-.doc-item img { height: auto; object-fit: contain; display: block; }
 .doc-transcript { margin-top: 28px; max-width: 70ch; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; }
 .doc-transcript summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
 .doc-transcript summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
