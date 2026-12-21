@@ -1,17 +1,12 @@
 /* =================================================================
-   Həsən & Hüseyn — charity site
+   Asiman İskəndərli — charity site
    Translations + lightbox + copy + gallery injection + animations
 ================================================================= */
 
 // ---------- TRANSLATIONS ----------
 const I18N = {
   az: {
-    "hero.title":        "İki oğlumun ürəyi xəstədir, tək bacarmıram. Bir ana kimi xahiş edirəm: yaşamalarına kömək olun",
-    "hero.sign":         "Uşaqların anası",
-    "hero.photoTag":     "Həsən və Hüseyn nənələri ilə",
-    "hero.names":        "Həsən və Hüseyn Cəfərov",
-    "hero.holder":       "Kart sahibi",
-    "hero.holderRole":   "nənələri",
+    "hero.title":        "Balaca Asiman ağır xəstəlikdən sağalmaq üçün sizin köməyinizi gözləyir",
     "hero.badge":        "Təcili yardım kampaniyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hekayəni oxu",
@@ -19,51 +14,40 @@ const I18N = {
     "cta.top":           "Yuxarı qalx",
     "cta.whatsapp":      "WhatsApp ilə əlaqə",
     "wa.bubble":         "Ailə ilə əlaqə saxla",
-    "cta.docs":          "Sənədlərə bax",
 
-    "story.title":       "Hekayələri",
-    "story.quote": "Aparat yerləşdirilməsə, ürək hər an fəaliyyətini dayandıra bilər.",
+    "story.title":       "Asimanın hekayəsi",
+    "story.quote": "Əməliyyat Asimanın sağlamlığa qovuşması üçün yeganə yoldur.",
     "story.h1": "Diaqnoz",
-    "story.p1": "Əkiz qardaşlar Həsən və Hüseyn ağır ürək qüsuru ilə mübarizə aparırlar. Onların ürəyində dəlik var və ciddi ürək ritm pozğunluğu (paroksizm) aşkarlanıb.",
-    "story.h2": "Təhlükə nədir",
-    "story.p2": "Həkimlər bildirir ki, ürəyin fəaliyyətini qorumaq üçün təcili olaraq ürəyə xüsusi aparat yerləşdirilməlidir.",
-    "story.h3": "Nə lazımdır",
-    "story.p3": "Təəssüf ki, bu əməliyyatın Azərbaycanda mümkün müalicəsi yoxdur. Həkimlərin tövsiyəsi ilə uşaqların İsraildə əməliyyat olunması planlaşdırılır.",
+    "story.p1": "26.10.2017-ci il təvəllüdlü Asiman İskəndərli ağır formalı beta-talassemiya xəstəliyindən əziyyət çəkir.",
+    "story.h2": "Nə lazımdır",
+    "story.p2": "Asimanın sağlamlığına qovuşması üçün ilik nəqli əməliyyatı nəzərdə tutulub. Əməliyyat Türkiyənin Antalya şəhərində yerləşən Medical Park Xəstəxanasında, Akif həkim tərəfindən həyata keçiriləcək.",
+    "story.h3": "Necə kömək etmək olar",
+    "story.p3": "Bu çətin yolda ailənin xeyirxah insanların maddi və mənəvi dəstəyinə ehtiyacı var. Maddi yardım etmək imkanı olmayanlar bu səhifəni yayaraq xeyirxah insanların ailəyə çatmasına vasitəçi ola bilərlər.",
 
     "condition.title":   "Tibbi Vəziyyət",
-    "condition.hasan":   "Anadangəlmə ürək qüsuru: ürəkdə dəlik. <span class=\"medical\">(tibbi: VSD ~9 mm, PFO, aberran bant)</span>",
-    "condition.huseyn":  "Anadangəlmə ürək qüsuru: ürəkdə dəlik. <span class=\"medical\">(tibbi: VSD ~9 mm, PFO, aberran bant)</span>",
+    "condition.asimanTitle": "Asiman",
+    "condition.asiman":  "Doğum tarixi: 26.10.2017. Ağır formalı beta-talassemiya.",
+    "condition.surgeryTitle": "Əməliyyat",
+    "condition.surgery": "İlik nəqli. Medical Park Xəstəxanası, Antalya (Türkiyə). Cərrah: Akif həkim.",
 
-    "gallery.title":     "Həsən-Hüseynin gözündən",
-
-    "docs.title":        "Rəsmi Sənədlər",
-    "docs.caption":      "Bu sənədlər diaqnozu və müalicənin Azərbaycanda mümkün olmamasını təsdiq edir.",
-
-    "donate.title":      "Yardım Etmək Üçün",
-    "donate.caption":    "Bütün kartlar ailənin adına qeydiyyatdadır.",
+    "donate.caption":    "Bank kartları birbaşa ailəyə məxsusdur və ailənin özündədir.",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
     "contact.cardTitle":     "Ailə",
-    "contact.father":        "Ata",
-    "contact.fatherName":    "Daşdəmir Cəfərov",
     "contact.address":       "Ünvan",
-    "contact.addressValue":  "Sumqayıt şəhəri, 6-cı mikrorayon, Bina 35K, Mənzil 73 (kirayə)",
+    "contact.addressValue":  "Bakı şəhəri, Qaradağ rayonu, Qobustan qəsəbəsi, Akif Zeynalov küçəsi, 6A",
     "contact.phone":         "Telefon",
+    "contact.verify":        "Məlumatın doğruluğunu yoxlamaq istəyən hər kəs ailə ilə birbaşa əlaqə saxlayaraq vəziyyəti araşdıra bilər.",
 
-    "footer.note":       "© 2026 Həsən və Hüseyn Cəfərov",
+    "footer.note":       "© 2026 Asiman İskəndərli",
 
     "paid.daysLeft":     "{n} gün qalıb",
     "paid.lastDay":      "Son gün"
   },
 
   tr: {
-    "hero.title":        "İki oğlumun kalbi hasta, tek başıma yapamıyorum. Bir anne olarak rica ediyorum: yaşamaları için yardım edin",
-    "hero.sign":         "Çocukların annesi",
-    "hero.photoTag":     "Hasan ve Hüseyn nineleriyle",
-    "hero.names":        "Həsən ve Hüseyn Cəfərov",
-    "hero.holder":       "Kart sahibi",
-    "hero.holderRole":   "nineleri",
+    "hero.title":        "Küçük Asiman'ın ağır bir hastalıktan kurtulması için yardımınıza ihtiyacı var",
     "hero.badge":        "Acil yardım kampanyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hikayeyi oku",
@@ -71,51 +55,40 @@ const I18N = {
     "cta.top":           "Yukarı çık",
     "cta.whatsapp":      "WhatsApp ile iletişim",
     "wa.bubble":         "Aileyle iletişime geç",
-    "cta.docs":          "Belgelere bak",
 
-    "story.title":       "Hikayeleri",
-    "story.quote": "Cihaz yerleştirilmezse kalp her an çalışmayı durdurabilir.",
+    "story.title":       "Asiman'ın hikayesi",
+    "story.quote": "Ameliyat, Asiman'ın sağlığına kavuşması için tek yoldur.",
     "story.h1": "Teşhis",
-    "story.p1": "İkiz kardeşler Həsən ve Hüseyn ağır kalp kusuru ile mücadele ediyorlar. Kalplerinde delik var ve ciddi kalp ritim bozukluğu (paroksizm) tespit edildi.",
-    "story.h2": "Tehlike nedir",
-    "story.p2": "Doktorlar belirtiyor ki, kalbin işlevini korumak için acilen kalbe özel bir cihaz yerleştirilmelidir.",
-    "story.h3": "Ne gerekiyor",
-    "story.p3": "Maalesef bu ameliyatın Azerbaycan'da mümkün tedavisi yoktur. Doktorların tavsiyesi üzerine çocukların İsrail'de ameliyat olmaları planlanıyor.",
+    "story.p1": "26.10.2017 doğumlu Asiman İskenderli, ağır formda beta talasemi hastalığıyla mücadele ediyor.",
+    "story.h2": "Ne gerekiyor",
+    "story.p2": "Asiman'ın sağlığına kavuşması için kemik iliği nakli ameliyatı planlanıyor. Ameliyat, Türkiye'nin Antalya şehrindeki Medical Park Hastanesi'nde, Dr. Akif tarafından yapılacak.",
+    "story.h3": "Nasıl yardım edilir",
+    "story.p3": "Bu zorlu yolda ailenin hayırseverlerin maddi ve manevi desteğine ihtiyacı var. Maddi yardım imkânı olmayanlar bu sayfayı paylaşarak hayırseverlerin aileye ulaşmasına aracı olabilir.",
 
     "condition.title":   "Tıbbi Durum",
-    "condition.hasan":   "Doğuştan kalp kusuru: kalpte delik. <span class=\"medical\">(tıbbi: VSD ~9 mm, PFO, aberran bant)</span>",
-    "condition.huseyn":  "Doğuştan kalp kusuru: kalpte delik. <span class=\"medical\">(tıbbi: VSD ~9 mm, PFO, aberran bant)</span>",
+    "condition.asimanTitle": "Asiman",
+    "condition.asiman":  "Doğum tarihi: 26.10.2017. Ağır formda beta talasemi.",
+    "condition.surgeryTitle": "Ameliyat",
+    "condition.surgery": "Kemik iliği nakli. Medical Park Hastanesi, Antalya (Türkiye). Cerrah: Dr. Akif.",
 
-    "gallery.title":     "Həsən ve Hüseyn'in gözünden",
-
-    "docs.title":        "Resmi Belgeler",
-    "docs.caption":      "Bu belgeler tanıyı ve tedavinin Azerbaycan'da mümkün olmadığını teyit ediyor.",
-
-    "donate.title":      "Yardım için",
-    "donate.caption":    "Tüm kartlar ailenin adına kayıtlıdır.",
+    "donate.caption":    "Banka kartları doğrudan aileye aittir ve ailenin kendisindedir.",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
     "contact.cardTitle":     "Aile",
-    "contact.father":        "Baba",
-    "contact.fatherName":    "Daşdəmir Cəfərov",
     "contact.address":       "Adres",
-    "contact.addressValue":  "Sumqayıt şehri, 6. mikrorayon, Bina 35K, Daire 73 (kira)",
+    "contact.addressValue":  "Bakü, Qaradağ ilçesi, Qobustan kasabası, Akif Zeynalov sokağı, 6A",
     "contact.phone":         "Telefon",
+    "contact.verify":        "Bilginin doğruluğunu kontrol etmek isteyen herkes aileyle doğrudan iletişime geçerek durumu araştırabilir.",
 
-    "footer.note":       "© 2026 Həsən ve Hüseyn Cəfərov",
+    "footer.note":       "© 2026 Asiman İskenderli",
 
     "paid.daysLeft":     "{n} gün kaldı",
     "paid.lastDay":      "Son gün"
   },
 
   ru: {
-    "hero.title":        "У обоих моих сыновей больное сердце, одной мне не справиться. Как мать прошу: помогите им жить",
-    "hero.sign":         "Мама мальчиков",
-    "hero.photoTag":     "Хасан и Хусейн с бабушкой",
-    "hero.names":        "Хасан и Хусейн Джафаровы",
-    "hero.holder":       "Владелец карты",
-    "hero.holderRole":   "бабушка",
+    "hero.title":        "Маленькому Асиману нужна ваша помощь, чтобы победить тяжёлую болезнь",
     "hero.badge":        "Срочная кампания помощи",
     "cta.donate":        "Помочь",
     "cta.story":         "Читать историю",
@@ -123,91 +96,74 @@ const I18N = {
     "cta.top":           "Наверх",
     "cta.whatsapp":      "Написать в WhatsApp",
     "wa.bubble":         "Связаться с семьёй",
-    "cta.docs":          "Посмотреть документы",
 
-    "story.title":       "Их история",
-    "story.quote": "Без установки аппарата сердце может остановиться в любой момент.",
+    "story.title":       "История Асимана",
+    "story.quote": "Операция — единственный путь к выздоровлению Асимана.",
     "story.h1": "Диагноз",
-    "story.p1": "Братья-близнецы Хасан и Хусейн борются с тяжёлым пороком сердца. У них в сердце имеется отверстие, и выявлено серьёзное нарушение сердечного ритма (пароксизм).",
-    "story.h2": "В чём опасность",
-    "story.p2": "Врачи сообщают, что для сохранения работы сердца необходимо срочно установить специальный аппарат.",
-    "story.h3": "Что нужно",
-    "story.p3": "К сожалению, данная операция недоступна в Азербайджане. По рекомендации врачей планируется проведение операции в Израиле.",
+    "story.p1": "Асиман Искендерли, 26.10.2017 года рождения, страдает тяжёлой формой бета-талассемии.",
+    "story.h2": "Что нужно",
+    "story.p2": "Для выздоровления Асимана предусмотрена операция по пересадке костного мозга. Операцию проведёт врач Акиф в больнице Medical Park в турецком городе Анталья.",
+    "story.h3": "Как помочь",
+    "story.p3": "На этом трудном пути семье нужна материальная и моральная поддержка добрых людей. Те, кто не может помочь материально, могут поделиться этой страницей, помогая ей дойти до неравнодушных людей.",
 
     "condition.title":   "Медицинское состояние",
-    "condition.hasan":   "Врождённый порок сердца: отверстие в сердце. <span class=\"medical\">(медицинский: ДМЖП ~9 мм, ООО, аберрантный пучок)</span>",
-    "condition.huseyn":  "Врождённый порок сердца: отверстие в сердце. <span class=\"medical\">(медицинский: ДМЖП ~9 мм, ООО, аберрантный пучок)</span>",
+    "condition.asimanTitle": "Асиман",
+    "condition.asiman":  "Дата рождения: 26.10.2017. Тяжёлая форма бета-талассемии.",
+    "condition.surgeryTitle": "Операция",
+    "condition.surgery": "Пересадка костного мозга. Больница Medical Park, Анталья (Турция). Врач: Акиф.",
 
-    "gallery.title":     "Глазами Хасана и Хусейна",
-
-    "docs.title":        "Официальные документы",
-    "docs.caption":      "Эти документы подтверждают диагноз и то, что лечение в Азербайджане недоступно.",
-
-    "donate.title":      "Реквизиты для помощи",
-    "donate.caption":    "Все карты оформлены на семью.",
+    "donate.caption":    "Банковские карты принадлежат непосредственно семье и находятся у неё.",
     "donate.copy":       "Копировать",
     "donate.copied":     "Скопировано",
 
     "contact.cardTitle":     "Семья",
-    "contact.father":        "Отец",
-    "contact.fatherName":    "Дашдемир Джафаров",
     "contact.address":       "Адрес",
-    "contact.addressValue":  "г. Сумгаит, 6-й микрорайон, дом 35К, квартира 73 (съёмная)",
+    "contact.addressValue":  "г. Баку, Гарадагский район, пос. Гобустан, ул. Акифа Зейналова, 6А",
     "contact.phone":         "Телефон",
+    "contact.verify":        "Каждый, кто хочет проверить достоверность информации, может связаться с семьёй напрямую.",
 
-    "footer.note":       "© 2026 Хасан и Хусейн Джафаровы",
+    "footer.note":       "© 2026 Асиман Искендерли",
 
     "paid.daysLeft":     "Осталось дней: {n}",
     "paid.lastDay":      "Последний день"
   },
 
   en: {
-    "hero.title":        "Both my sons have sick hearts, and I cannot do this alone. As a mother, I ask you: help them live",
-    "hero.sign":         "The boys’ mother",
-    "hero.photoTag":     "Hasan and Huseyn with their grandmother",
-    "hero.names":        "Hasan and Huseyn Jafarov",
-    "hero.holder":       "Cardholder",
-    "hero.holderRole":   "grandmother",
+    "hero.title":        "Little Asiman needs your help to recover from a serious illness",
     "hero.badge":        "Urgent fundraising campaign",
     "cta.donate":        "Donate",
-    "cta.story":         "Read their story",
+    "cta.story":         "Read the story",
     "cta.cards":         "View cards",
     "cta.top":           "Back to top",
     "cta.whatsapp":      "Contact on WhatsApp",
     "wa.bubble":         "Contact the family",
-    "cta.docs":          "View documents",
 
-    "story.title":       "Their Story",
-    "story.quote": "Without the device, the heart could stop at any moment.",
+    "story.title":       "Asiman's Story",
+    "story.quote": "The operation is Asiman's only way to regain his health.",
     "story.h1": "Diagnosis",
-    "story.p1": "Twin brothers Hasan and Huseyn are battling a severe heart defect. They have a hole in their hearts, and a serious heart rhythm disorder (paroxysm) has been detected.",
-    "story.h2": "The danger",
-    "story.p2": "Doctors say that a special device must urgently be implanted in the heart to preserve its function.",
-    "story.h3": "What is needed",
-    "story.p3": "Unfortunately, this surgery is not available in Azerbaijan. On the doctors' recommendation, the surgery is planned to be carried out in Israel.",
+    "story.p1": "Asiman Iskandarli, born on 26.10.2017, suffers from severe beta-thalassemia.",
+    "story.h2": "What is needed",
+    "story.p2": "A bone marrow transplant is planned for Asiman's recovery. The operation will be carried out by Dr. Akif at Medical Park Hospital in Antalya, Turkey.",
+    "story.h3": "How to help",
+    "story.p3": "On this difficult road the family needs the financial and moral support of kind people. Those who cannot donate can still help by sharing this page so that it reaches more kind-hearted people.",
 
     "condition.title":   "Medical Condition",
-    "condition.hasan":   "Congenital heart defect: a hole in the heart. <span class=\"medical\">(medical: VSD ~9 mm, PFO, aberrant band)</span>",
-    "condition.huseyn":  "Congenital heart defect: a hole in the heart. <span class=\"medical\">(medical: VSD ~9 mm, PFO, aberrant band)</span>",
+    "condition.asimanTitle": "Asiman",
+    "condition.asiman":  "Date of birth: 26.10.2017. Severe beta-thalassemia.",
+    "condition.surgeryTitle": "Operation",
+    "condition.surgery": "Bone marrow transplant. Medical Park Hospital, Antalya (Turkey). Surgeon: Dr. Akif.",
 
-    "gallery.title":     "Through Həsən & Hüseyn's eyes",
-
-    "docs.title":        "Official Documents",
-    "docs.caption":      "These documents confirm the diagnosis and that treatment is not available in Azerbaijan.",
-
-    "donate.title":      "How to Donate",
-    "donate.caption":    "All cards are registered in the family's name.",
+    "donate.caption":    "The bank cards belong directly to the family and are held by the family.",
     "donate.copy":       "Copy",
     "donate.copied":     "Copied",
 
     "contact.cardTitle":     "Family",
-    "contact.father":        "Father",
-    "contact.fatherName":    "Dashdamir Jafarov",
     "contact.address":       "Address",
-    "contact.addressValue":  "Sumgayit city, 6th microdistrict, Building 35K, Apartment 73 (rented)",
+    "contact.addressValue":  "Baku, Qaradagh district, Gobustan settlement, 6A Akif Zeynalov street",
     "contact.phone":         "Phone",
+    "contact.verify":        "Anyone who wants to verify the information can contact the family directly.",
 
-    "footer.note":       "© 2026 Hasan and Huseyn Jafarov",
+    "footer.note":       "© 2026 Asiman Iskandarli",
 
     "paid.daysLeft":     "{n} days left",
     "paid.lastDay":      "Last day"
@@ -270,8 +226,8 @@ function renderPaidChip(dict) {
 }
 
 // ---------- GALLERY & DOCS INJECTION ----------
-const PHOTOS = Array.from({ length: 9 }, (_, i) => `images/photo-${i + 1}.jpg`);
-const DOCS   = Array.from({ length: 5 }, (_, i) => `images/doc-${i + 1}.jpg`);
+const PHOTOS = [];
+const DOCS   = [];
 
 // Fixed album tilts (degrees) so the layout is the same on every visit.
 const TILTS = [-1.6, 1.2, -0.6, 1.5, -1.1, 0.7, -1.4, 0.9, -0.4];
@@ -291,11 +247,12 @@ function makeOpenable(el, open) {
 
 function buildGallery() {
   const grid = document.getElementById("galleryGrid");
+  if (!PHOTOS.length) { document.getElementById("gallery").hidden = true; return; }
   PHOTOS.forEach((src, idx) => {
     const div = document.createElement("div");
     div.className = "gallery-item";
     div.style.setProperty("--tilt", `${TILTS[idx % TILTS.length]}deg`);
-    div.innerHTML = `<img src="${src}" alt="Həsən və Hüseyn, foto ${idx + 1}" loading="lazy" />`;
+    div.innerHTML = `<img src="${src}" alt="Asiman, foto ${idx + 1}" loading="lazy" />`;
     makeOpenable(div, () => openLightbox(PHOTOS, idx));
     grid.appendChild(div);
   });
@@ -303,6 +260,7 @@ function buildGallery() {
 
 function buildDocs() {
   const grid = document.getElementById("docsGrid");
+  if (!DOCS.length) { document.getElementById("documents").hidden = true; return; }
   DOCS.forEach((src, idx) => {
     const div = document.createElement("div");
     div.className = "doc-item";
