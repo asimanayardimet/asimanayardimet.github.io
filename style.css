@@ -1686,3 +1686,15 @@ a.contact-tel:hover { text-decoration: underline; }
   body:has(.donate-bar.visible) .whatsapp-fab,
   body:has(.donate-bar.visible) .to-top { bottom: calc(env(safe-area-inset-bottom, 0px) + 100px); }
 }
+
+
+/* ============== SINGLE DOCUMENT + TRANSCRIPT ============== */
+.docs-grid { grid-template-columns: minmax(0, 460px); }
+.doc-item { aspect-ratio: auto; }
+.doc-item img { height: auto; object-fit: contain; display: block; }
+.doc-transcript { margin-top: 28px; max-width: 70ch; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; }
+.doc-transcript summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+.doc-transcript summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.doc-transcript div { padding-bottom: 12px; line-height: 1.65; }
+.doc-transcript p { margin: 0 0 14px; }
+.contact-card .section-caption { color: rgba(255, 255, 255, 0.85); margin: 18px 0 0; font-size: 0.95rem; }

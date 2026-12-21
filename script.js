@@ -30,6 +30,10 @@ const I18N = {
     "condition.surgeryTitle": "Əməliyyat",
     "condition.surgery": "İlik nəqli. Medical Park Xəstəxanası, Antalya (Türkiyə). Cərrah: Akif həkim.",
 
+    "docs.title":        "Rəsmi Sənəd",
+    "docs.caption":      "Milli Hematologiya və Transfuziologiya Mərkəzinin məktubu Asimanın diaqnozunu və ilik nəqli əməliyyatının zəruriliyini təsdiq edir. Şəkli böyütmək üçün üzərinə basın.",
+    "docs.transcript":   "Sənədin mətni (yazılı şəkildə)",
+
     "donate.caption":    "Bank kartları birbaşa ailəyə məxsusdur və ailənin özündədir.",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
@@ -70,6 +74,10 @@ const I18N = {
     "condition.asiman":  "Doğum tarihi: 26.10.2017. Ağır formda beta talasemi.",
     "condition.surgeryTitle": "Ameliyat",
     "condition.surgery": "Kemik iliği nakli. Medical Park Hastanesi, Antalya (Türkiye). Cerrah: Dr. Akif.",
+
+    "docs.title":        "Resmi Belge",
+    "docs.caption":      "Ulusal Hematoloji ve Transfüzyoloji Merkezi'nin yazısı, Asiman'ın teşhisini ve kemik iliği nakli ameliyatının gerekliliğini doğruluyor. Büyütmek için görsele tıklayın.",
+    "docs.transcript":   "Belgenin metni (yazılı hâli, Azerbaycanca orijinal)",
 
     "donate.caption":    "Banka kartları doğrudan aileye aittir ve ailenin kendisindedir.",
     "donate.copy":       "Kopyala",
@@ -112,6 +120,10 @@ const I18N = {
     "condition.surgeryTitle": "Операция",
     "condition.surgery": "Пересадка костного мозга. Больница Medical Park, Анталья (Турция). Врач: Акиф.",
 
+    "docs.title":        "Официальный документ",
+    "docs.caption":      "Письмо Национального центра гематологии и трансфузиологии подтверждает диагноз Асимана и необходимость пересадки костного мозга. Нажмите на изображение, чтобы увеличить.",
+    "docs.transcript":   "Текст документа (в печатном виде, оригинал на азербайджанском)",
+
     "donate.caption":    "Банковские карты принадлежат непосредственно семье и находятся у неё.",
     "donate.copy":       "Копировать",
     "donate.copied":     "Скопировано",
@@ -152,6 +164,10 @@ const I18N = {
     "condition.asiman":  "Date of birth: 26.10.2017. Severe beta-thalassemia.",
     "condition.surgeryTitle": "Operation",
     "condition.surgery": "Bone marrow transplant. Medical Park Hospital, Antalya (Turkey). Surgeon: Dr. Akif.",
+
+    "docs.title":        "Official Document",
+    "docs.caption":      "A letter from the National Hematology and Transfusiology Center confirms Asiman's diagnosis and that a bone marrow transplant is necessary. Click the image to enlarge.",
+    "docs.transcript":   "Document text (typed out, original in Azerbaijani)",
 
     "donate.caption":    "The bank cards belong directly to the family and are held by the family.",
     "donate.copy":       "Copy",
@@ -227,7 +243,7 @@ function renderPaidChip(dict) {
 
 // ---------- GALLERY & DOCS INJECTION ----------
 const PHOTOS = [];
-const DOCS   = [];
+const DOCS   = ["images/doc-1.jpg"];
 
 // Fixed album tilts (degrees) so the layout is the same on every visit.
 const TILTS = [-1.6, 1.2, -0.6, 1.5, -1.1, 0.7, -1.4, 0.9, -0.4];
