@@ -243,7 +243,7 @@ function renderPaidChip(dict) {
 
 // ---------- GALLERY & DOCS INJECTION ----------
 const PHOTOS = [];
-const DOCS   = Array.from({ length: 5 }, (_, i) => `images/doc-${i + 1}.jpg`);
+const DOCS   = Array.from({ length: 8 }, (_, i) => `images/doc-${i + 1}.jpg`);
 
 // Fixed album tilts (degrees) so the layout is the same on every visit.
 const TILTS = [-1.6, 1.2, -0.6, 1.5, -1.1, 0.7, -1.4, 0.9, -0.4];
