@@ -6,7 +6,7 @@
 // ---------- TRANSLATIONS ----------
 const I18N = {
   az: {
-    "hero.title":        "Balaca Asiman ağır xəstəlikdən sağalmaq üçün sizin köməyinizi gözləyir",
+    "hero.title":        "Asimanın anası olaraq sizdən xahiş edirəm: qızımın sağalmasına kömək edin.",
     "hero.badge":        "Təcili yardım kampaniyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hekayəni oxu",
@@ -36,7 +36,7 @@ const I18N = {
     "docs.caption":      "Milli Hematologiya və Transfuziologiya Mərkəzinin məktubu və son analiz nəticələri Asimanın diaqnozunu və ilik nəqli əməliyyatının zəruriliyini təsdiq edir. Böyütmək üçün şəklin üzərinə basın.",
     "docs.transcript":   "Məktubun mətni (yazılı şəkildə)",
 
-    "donate.caption":    "Bank kartları birbaşa ailəyə məxsusdur və ailənin özündədir.",
+    "donate.caption":    "Bank kartları ailəmizə məxsusdur və özümüzdədir. Hər köməyə görə sizə minnətdaram.",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
@@ -53,7 +53,7 @@ const I18N = {
   },
 
   tr: {
-    "hero.title":        "Küçük Asiman'ın ağır bir hastalıktan kurtulması için yardımınıza ihtiyacı var",
+    "hero.title":        "Asiman'ın annesi olarak sizden rica ediyorum: kızımın iyileşmesine yardım edin.",
     "hero.badge":        "Acil yardım kampanyası",
     "cta.donate":        "Yardım et",
     "cta.story":         "Hikayeyi oku",
@@ -83,7 +83,7 @@ const I18N = {
     "docs.caption":      "Ulusal Hematoloji ve Transfüzyoloji Merkezi'nin yazısı ve son tahlil sonuçları Asiman'ın teşhisini ve kemik iliği nakli ameliyatının gerekliliğini doğruluyor. Büyütmek için görsele tıklayın.",
     "docs.transcript":   "Yazının metni (yazılı hâli, Azerbaycanca orijinal)",
 
-    "donate.caption":    "Banka kartları doğrudan aileye aittir ve ailenin kendisindedir.",
+    "donate.caption":    "Banka kartları ailemize aittir ve bizdedir. Her yardım için size minnettarım.",
     "donate.copy":       "Kopyala",
     "donate.copied":     "Kopyalandı",
 
@@ -100,7 +100,7 @@ const I18N = {
   },
 
   ru: {
-    "hero.title":        "Маленькому Асиману нужна ваша помощь, чтобы победить тяжёлую болезнь",
+    "hero.title":        "Как мама Асиман, я прошу вас: помогите моей дочери выздороветь.",
     "hero.badge":        "Срочная кампания помощи",
     "cta.donate":        "Помочь",
     "cta.story":         "Читать историю",
@@ -130,7 +130,7 @@ const I18N = {
     "docs.caption":      "Письмо Национального центра гематологии и трансфузиологии и последние результаты анализов подтверждают диагноз Асимана и необходимость пересадки костного мозга. Нажмите на изображение, чтобы увеличить.",
     "docs.transcript":   "Текст письма (в печатном виде, оригинал на азербайджанском)",
 
-    "donate.caption":    "Банковские карты принадлежат непосредственно семье и находятся у неё.",
+    "donate.caption":    "Банковские карты принадлежат нашей семье и находятся у нас. Благодарю за любую помощь.",
     "donate.copy":       "Копировать",
     "donate.copied":     "Скопировано",
 
@@ -147,7 +147,7 @@ const I18N = {
   },
 
   en: {
-    "hero.title":        "Little Asiman needs your help to recover from a serious illness",
+    "hero.title":        "As Asiman's mother, I am asking you: please help my daughter get well.",
     "hero.badge":        "Urgent fundraising campaign",
     "cta.donate":        "Donate",
     "cta.story":         "Read the story",
@@ -177,7 +177,7 @@ const I18N = {
     "docs.caption":      "A letter from the National Hematology and Transfusiology Center and the latest lab results confirm Asiman's diagnosis and that a bone marrow transplant is necessary. Click the image to enlarge.",
     "docs.transcript":   "Letter text (typed out, original in Azerbaijani)",
 
-    "donate.caption":    "The bank cards belong directly to the family and are held by the family.",
+    "donate.caption":    "The bank cards belong to our family and are held by us. Thank you for any help.",
     "donate.copy":       "Copy",
     "donate.copied":     "Copied",
 
