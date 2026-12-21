@@ -1695,3 +1695,9 @@ a.contact-tel:hover { text-decoration: underline; }
 .doc-transcript div { padding-bottom: 12px; line-height: 1.65; }
 .doc-transcript p { margin: 0 0 14px; }
 .contact-card .section-caption { color: rgba(255, 255, 255, 0.85); margin: 18px 0 0; font-size: 0.95rem; }
+
+/* hero portrait photo: show the face, not the bottom of the frame */
+@media (max-width: 899px) {
+  .hero-v2 .hero-photo img { aspect-ratio: 1 / 1; object-position: 50% 28%; }
+}
+.hero-v2 .hero-photo img { background: #e9edf3; }

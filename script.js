@@ -30,6 +30,7 @@ const I18N = {
     "condition.surgeryTitle": "Əməliyyat",
     "condition.surgery": "İlik nəqli. Medical Park Xəstəxanası, Antalya (Türkiyə). Cərrah: Akif həkim.",
 
+    "gallery.title":     "Foto Qalereya",
     "docs.title":        "Rəsmi Sənədlər",
     "docs.caption":      "Milli Hematologiya və Transfuziologiya Mərkəzinin məktubu və son analiz nəticələri Asimanın diaqnozunu və ilik nəqli əməliyyatının zəruriliyini təsdiq edir. Böyütmək üçün şəklin üzərinə basın.",
     "docs.transcript":   "Məktubun mətni (yazılı şəkildə)",
@@ -75,6 +76,7 @@ const I18N = {
     "condition.surgeryTitle": "Ameliyat",
     "condition.surgery": "Kemik iliği nakli. Medical Park Hastanesi, Antalya (Türkiye). Cerrah: Dr. Akif.",
 
+    "gallery.title":     "Fotoğraf Galerisi",
     "docs.title":        "Resmi Belgeler",
     "docs.caption":      "Ulusal Hematoloji ve Transfüzyoloji Merkezi'nin yazısı ve son tahlil sonuçları Asiman'ın teşhisini ve kemik iliği nakli ameliyatının gerekliliğini doğruluyor. Büyütmek için görsele tıklayın.",
     "docs.transcript":   "Yazının metni (yazılı hâli, Azerbaycanca orijinal)",
@@ -120,6 +122,7 @@ const I18N = {
     "condition.surgeryTitle": "Операция",
     "condition.surgery": "Пересадка костного мозга. Больница Medical Park, Анталья (Турция). Врач: Акиф.",
 
+    "gallery.title":     "Фотогалерея",
     "docs.title":        "Официальные документы",
     "docs.caption":      "Письмо Национального центра гематологии и трансфузиологии и последние результаты анализов подтверждают диагноз Асимана и необходимость пересадки костного мозга. Нажмите на изображение, чтобы увеличить.",
     "docs.transcript":   "Текст письма (в печатном виде, оригинал на азербайджанском)",
@@ -165,6 +168,7 @@ const I18N = {
     "condition.surgeryTitle": "Operation",
     "condition.surgery": "Bone marrow transplant. Medical Park Hospital, Antalya (Turkey). Surgeon: Dr. Akif.",
 
+    "gallery.title":     "Photo Gallery",
     "docs.title":        "Official Documents",
     "docs.caption":      "A letter from the National Hematology and Transfusiology Center and the latest lab results confirm Asiman's diagnosis and that a bone marrow transplant is necessary. Click the image to enlarge.",
     "docs.transcript":   "Letter text (typed out, original in Azerbaijani)",
@@ -242,7 +246,7 @@ function renderPaidChip(dict) {
 }
 
 // ---------- GALLERY & DOCS INJECTION ----------
-const PHOTOS = [];
+const PHOTOS = Array.from({ length: 9 }, (_, i) => `images/photo-${i + 2}.jpg`);
 const DOCS   = Array.from({ length: 4 }, (_, i) => `images/doc-${i + 1}.jpg`);
 
 // Fixed album tilts (degrees) so the layout is the same on every visit.
