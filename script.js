@@ -13,6 +13,7 @@ const I18N = {
     "cta.cards":         "Kartlara bax",
     "cta.top":           "Yuxarı qalx",
     "cta.whatsapp":      "WhatsApp ilə əlaqə",
+    "cta.docs":          "Sənədlərə bax",
     "wa.bubble":         "Ailə ilə əlaqə saxla",
 
     "story.title":       "Asimanın hekayəsi",
@@ -59,6 +60,7 @@ const I18N = {
     "cta.cards":         "Kartlara bak",
     "cta.top":           "Yukarı çık",
     "cta.whatsapp":      "WhatsApp ile iletişim",
+    "cta.docs":          "Belgelere bak",
     "wa.bubble":         "Aileyle iletişime geç",
 
     "story.title":       "Asiman'ın hikayesi",
@@ -105,6 +107,7 @@ const I18N = {
     "cta.cards":         "Посмотреть карты",
     "cta.top":           "Наверх",
     "cta.whatsapp":      "Написать в WhatsApp",
+    "cta.docs":          "Посмотреть документы",
     "wa.bubble":         "Связаться с семьёй",
 
     "story.title":       "История Асимана",
@@ -151,6 +154,7 @@ const I18N = {
     "cta.cards":         "View cards",
     "cta.top":           "Back to top",
     "cta.whatsapp":      "Contact on WhatsApp",
+    "cta.docs":          "View documents",
     "wa.bubble":         "Contact the family",
 
     "story.title":       "Asiman's Story",
