@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Paid-until lock: runs before anything else is fetched -->
+  <script>
+  (function () {
+    // Change this date to extend. The site stays up until the end of that day, Baku time.
+    const PAID_UNTIL = new Date("2026-12-27T23:59:59+04:00");
+
+    if (Date.now() <= PAID_UNTIL.getTime()) {
+      window.PAID_UNTIL = PAID_UNTIL;
+      return;
+    }
+
+    const MSG = {
+      az: "Sayt müvəqqəti olaraq əlçatan deyil.",
+      tr: "Site geçici olarak erişilemiyor.",
+      ru: "Сайт временно недоступен.",
+      en: "This site is temporarily unavailable."
+    };
+    let lang = "az";
+    try { if (MSG[localStorage.getItem("lang")]) lang = localStorage.getItem("lang"); } catch (e) {}
+
+    const html =
+      '<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">' +
+      '<meta name="robots" content="noindex"><title>' + MSG[lang] + '</title>' +
+      '<style>body{margin:0;min-height:100vh;box-sizing:border-box;padding:24px;display:flex;' +
+      'align-items:center;justify-content:center;text-align:center;background:#f6f5f1;color:#16233b;' +
+      'font:500 1.15rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}</style></head>' +
+      '<body><p>' + MSG[lang] + '</p></body>';
+
+    function render() {
+      document.documentElement.lang = lang;
+      document.documentElement.innerHTML = html;
+    }
+    try { window.stop(); } catch (e) {}
+    render();
+    // If the parser could not be aborted, wipe whatever it appended after us.
+    document.addEventListener("DOMContentLoaded", render);
+  })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Əkiz qardaşlar Həsən və Hüseyn Cəfərovun ürək əməliyyatı üçün yardım kampaniyası." />
+  <title>Həsən & Hüseyn | Yardım Kampaniyası</title>
+
+  <!-- Favicon: two twin bars on night blue -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316233B'/%3E%3Crect x='9' y='8' width='4.5' height='16' rx='2.25' fill='%23E2A33A'/%3E%3Crect x='18.5' y='8' width='4.5' height='16' rx='2.25' fill='%23E2A33A'/%3E%3C/svg%3E" />
+
+  <!-- Preload hero image so it paints immediately -->
+  <link rel="preload" as="image" href="images/photo-10.jpg" fetchpriority="high" />
+
+  <!-- Google Fonts: Literata (headings) + Onest (body); both cover ə and Cyrillic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Literata:opsz,wght@7..72,500;7..72,600&family=Onest:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css?v=45" />
+
+  <!-- TikTok Pixel Code Start -->
+  <script>
+  !function (w, d, t) {
+    w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+  var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+  ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+    ttq.load('D8A23T3C77U45OQLN8S0');
+    ttq.page();
+  }(window, document, 'ttq');
+  </script>
+  <!-- TikTok Pixel Code End -->
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1290920789689738');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1290920789689738&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+
+  <!-- ============== HEADER ============== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Həsən və Hüseyn">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span>
+        <span class="brand-text">Həsən &amp; Hüseyn</span>
+      </a>
+
+      <nav class="lang-switcher" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="az">AZ</button>
+        <button type="button" class="lang-btn" data-lang="tr">TR</button>
+        <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============== HERO: text + photo side by side ============== -->
+  <section id="hero" class="hero hero-v2">
+    <div class="hero-aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+    <div class="hero-orb" aria-hidden="true"><i></i><i></i><i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+    <div class="container hero-layout">
+      <!-- Paid days left (billing marker, filled by script.js from PAID_UNTIL) -->
+      <span class="paid-chip" id="paidChip" role="img" hidden></span>
+      <div class="hero-inner">
+        <h1 class="hero-title" data-i18n="hero.title">İki oğlumun ürəyi xəstədir, tək bacarmıram. Bir ana kimi xahiş edirəm: yaşamalarına kömək olun</h1>
+        <p class="hero-sign"><span data-i18n="hero.sign">Uşaqların anası</span></p>
+
+        <p class="hero-holder"><span data-i18n="hero.holder">Kart sahibi</span>: <strong class="hero-holder-name">Tahira Jafarova</strong> (<span data-i18n="hero.holderRole">nənələri</span>)</p>
+        <p class="hero-holder" data-i18n="donate.caption">Bütün kartlar ailənin adına qeydiyyatdadır.</p>
+        <ul class="hero-cards" id="donate">
+          <li class="hero-card">
+            <div><span class="hero-card-bank">Kapital Bank · Visa</span><span class="hero-card-number">4172 1153 4726 1729</span></div>
+            <button class="btn-copy" type="button" data-copy="4172115347261729"><span class="btn-copy-label" data-i18n="donate.copy">Kopyala</span></button>
+          </li>
+          <li class="hero-card">
+            <div><span class="hero-card-bank">ABB Bank · Mastercard</span><span class="hero-card-number">5583 9021 3393 9794</span></div>
+            <button class="btn-copy" type="button" data-copy="5583902133939794"><span class="btn-copy-label" data-i18n="donate.copy">Kopyala</span></button>
+          </li>
+          <li class="hero-card">
+            <div><span class="hero-card-bank">Leobank · Mastercard</span><span class="hero-card-number">5411 2453 0849 9519</span></div>
+            <button class="btn-copy" type="button" data-copy="5411245308499519"><span class="btn-copy-label" data-i18n="donate.copy">Kopyala</span></button>
+          </li>
+        </ul>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/994505567143" class="btn btn-whatsapp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.385.694 4.605 1.886 6.479L4 29l7.703-1.835A11.951 11.951 0 0016.001 27c6.628 0 12-5.373 12-12s-5.372-12-12-12zm0 21.6a9.55 9.55 0 01-4.875-1.34l-.349-.207-4.572 1.089 1.107-4.45-.227-.36A9.6 9.6 0 1125.6 15a9.61 9.61 0 01-9.599 9.6zm5.531-7.187c-.303-.152-1.79-.883-2.067-.983-.277-.101-.479-.152-.681.152-.202.303-.781.983-.958 1.184-.176.202-.353.227-.656.076-.303-.152-1.278-.471-2.434-1.502-.9-.803-1.508-1.795-1.685-2.097-.176-.303-.019-.467.133-.618.137-.137.303-.353.455-.53.151-.176.202-.303.303-.505.101-.202.05-.379-.025-.53-.076-.151-.681-1.641-.933-2.247-.245-.591-.494-.51-.681-.519-.176-.008-.379-.011-.581-.011a1.12 1.12 0 00-.808.379c-.277.303-1.058 1.033-1.058 2.522 0 1.49 1.083 2.93 1.235 3.131.151.202 2.132 3.255 5.165 4.563.722.311 1.286.497 1.725.636.725.231 1.385.198 1.907.12.582-.086 1.79-.731 2.044-1.437.252-.706.252-1.31.177-1.437-.076-.126-.277-.202-.58-.354z"/></svg>
+            <span data-i18n="wa.bubble">Ailə ilə əlaqə saxla</span>
+          </a>
+          <a href="#story" class="btn btn-light">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>
+            <span data-i18n="cta.story">Hekayəni oxu</span>
+          </a>
+          <a href="#documents" class="btn btn-light">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            <span data-i18n="cta.docs">Sənədlərə bax</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Shown whole and uncovered: the family, the children and the portraits on the wall -->
+      <figure class="hero-photo">
+        <img src="images/photo-10.jpg" alt="Həsən və Hüseyn nənələri ilə" width="1200" height="1305" fetchpriority="high" />
+        <figcaption class="hero-photo-tag" data-i18n="hero.photoTag">Həsən və Hüseyn nənələri ilə</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============== STORY: photo + text ============== -->
+  <section id="story" class="section">
+    <div class="container story-grid">
+      <div class="story-photo">
+        <img src="images/photo-1.jpg" alt="Həsən və Hüseyn" loading="lazy" />
+        <span class="story-tag" data-i18n="hero.names">Həsən və Hüseyn Cəfərov</span>
+      </div>
+      <div class="story-content">
+        <h2 class="section-title" data-i18n="story.title">Hekayələri</h2>
+        <blockquote class="story-quote" data-i18n="story.quote">Aparat yerləşdirilməsə, ürək hər an fəaliyyətini dayandıra bilər.</blockquote>
+          <div class="story-part">
+            <h3 data-i18n="story.h1">Diaqnoz</h3>
+            <p data-i18n="story.p1">Əkiz qardaşlar Həsən və Hüseyn ağır ürək qüsuru ilə mübarizə aparırlar. Onların ürəyində dəlik var və ciddi ürək ritm pozğunluğu (paroksizm) aşkarlanıb.</p>
+          </div>
+          <div class="story-part">
+            <h3 data-i18n="story.h2">Təhlükə nədir</h3>
+            <p data-i18n="story.p2">Həkimlər bildirir ki, ürəyin fəaliyyətini qorumaq üçün təcili olaraq ürəyə xüsusi aparat yerləşdirilməlidir.</p>
+          </div>
+          <div class="story-part">
+            <h3 data-i18n="story.h3">Nə lazımdır</h3>
+            <p data-i18n="story.p3">Təəssüf ki, bu əməliyyatın Azərbaycanda mümkün müalicəsi yoxdur. Həkimlərin tövsiyəsi ilə uşaqların İsraildə əməliyyat olunması planlaşdırılır.</p>
+          </div>
+        <a href="#donate" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
+          <span data-i18n="cta.donate">Yardım et</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== MEDICAL CONDITION ============== -->
+  <section id="condition" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="condition.title">Tibbi Vəziyyət</h2>
+
+      <div class="condition-grid">
+        <article class="condition-card">
+          <h3>Həsən</h3>
+          <p data-i18n="condition.hasan">
+            Anadangəlmə ürək qüsuru: ürəkdə dəlik
+            <span class="medical">(tibbi: VSD ~9 mm, PFO, aberran bant).</span>
+          </p>
+        </article>
+
+        <article class="condition-card">
+          <h3>Hüseyn</h3>
+          <p data-i18n="condition.huseyn">
+            Anadangəlmə ürək qüsuru: ürəkdə dəlik
+            <span class="medical">(tibbi: VSD ~9 mm, PFO, aberran bant).</span>
+          </p>
+        </article>
+
+        <article class="condition-card contact-card">
+          <h3 data-i18n="contact.cardTitle">Ailə</h3>
+          <ul class="contact-info">
+            <li>
+              <span class="contact-info-label" data-i18n="contact.father">Ata</span>
+              <span class="contact-info-value" data-i18n="contact.fatherName">Daşdəmir Cəfərov</span>
+            </li>
+            <li>
+              <span class="contact-info-label" data-i18n="contact.address">Ünvan</span>
+              <span class="contact-info-value" data-i18n="contact.addressValue">Sumqayıt şəhəri, 6-cı mikrorayon, Bina 35K, Mənzil 73 (kirayə)</span>
+            </li>
+            <li>
+              <span class="contact-info-label" data-i18n="contact.phone">Telefon</span>
+              <a class="contact-info-value contact-tel" href="tel:+994505567143">+994 50 556 71 43</a>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== GALLERY ============== -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="gallery.title">Foto Qalereya</h2>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Photos injected by JS for cleanliness -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== DOCUMENTS ============== -->
+  <section id="documents" class="section section-sky">
+    <div class="container">
+      <h2 class="section-title" data-i18n="docs.title">Rəsmi Sənədlər</h2>
+      <p class="section-caption" data-i18n="docs.caption">
+        Bu sənədlər diaqnozu və müalicənin Azərbaycanda mümkün olmamasını təsdiq edir.
+      </p>
+
+      <div class="docs-grid" id="docsGrid">
+        <!-- Documents injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== FOOTER ============== -->
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <p data-i18n="footer.note">© 2026 Həsən və Hüseyn Cəfərov</p>
+    </div>
+  </footer>
+
+  <!-- ============== STICKY DONATE BAR ============== -->
+  <div class="donate-bar" id="donateBar">
+    <button type="button" class="donate-pill" id="cardsFab">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
+      <span data-i18n="cta.cards">Kartlara bax</span>
+    </button>
+    <a class="donate-pill donate-pill-docs" href="#documents">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+      <span data-i18n="cta.docs">Sənədlərə bax</span>
+    </a>
+  </div>
+
+  <!-- ============== WHATSAPP FLOATING BUTTON ============== -->
+  <a href="https://wa.me/994505567143"
+     class="whatsapp-fab"
+     target="_blank"
+     rel="noopener"
+     aria-label="WhatsApp">
+    <span class="wa-bubble" data-i18n="wa.bubble">Ailə ilə əlaqə saxla</span>
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.385.694 4.605 1.886 6.479L4 29l7.703-1.835A11.951 11.951 0 0016.001 27c6.628 0 12-5.373 12-12s-5.372-12-12-12zm0 21.6a9.55 9.55 0 01-4.875-1.34l-.349-.207-4.572 1.089 1.107-4.45-.227-.36A9.6 9.6 0 1125.6 15a9.61 9.61 0 01-9.599 9.6zm5.531-7.187c-.303-.152-1.79-.883-2.067-.983-.277-.101-.479-.152-.681.152-.202.303-.781.983-.958 1.184-.176.202-.353.227-.656.076-.303-.152-1.278-.471-2.434-1.502-.9-.803-1.508-1.795-1.685-2.097-.176-.303-.019-.467.133-.618.137-.137.303-.353.455-.53.151-.176.202-.303.303-.505.101-.202.05-.379-.025-.53-.076-.151-.681-1.641-.933-2.247-.245-.591-.494-.51-.681-.519-.176-.008-.379-.011-.581-.011a1.12 1.12 0 00-.808.379c-.277.303-1.058 1.033-1.058 2.522 0 1.49 1.083 2.93 1.235 3.131.151.202 2.132 3.255 5.165 4.563.722.311 1.286.497 1.725.636.725.231 1.385.198 1.907.12.582-.086 1.79-.731 2.044-1.437.252-.706.252-1.31.177-1.437-.076-.126-.277-.202-.58-.354z"/>
+    </svg>
+  </a>
+
+  <!-- ============== BACK TO TOP ============== -->
+  <button type="button" class="to-top" id="toTop">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+    <span data-i18n="cta.top">Yuxarı qalx</span>
+  </button>
+
+  <!-- ============== LIGHTBOX ============== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+    <img class="lightbox-img" id="lightboxImg" alt="" />
+    <button class="lightbox-nav lightbox-next" type="button" id="lightboxNext" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="script.js?v=31"></script>
+</body>
+</html>
