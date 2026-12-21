@@ -139,11 +139,11 @@ const I18N = {
     "wa.bubble":         "Contact the family",
 
     "story.title":       "Asiman's Story",
-    "story.quote": "The operation is Asiman's only way to regain his health.",
+    "story.quote": "The operation is Asiman's only way to regain her health.",
     "story.h1": "Diagnosis",
-    "story.p1": "Asiman Iskandarli, born on 26.10.2017, suffers from severe beta-thalassemia.",
+    "story.p1": "Asiman Iskandarli, a girl born on 26.10.2017, suffers from severe beta-thalassemia.",
     "story.h2": "What is needed",
-    "story.p2": "A bone marrow transplant is planned for Asiman's recovery. The operation will be carried out by Dr. Akif at Medical Park Hospital in Antalya, Turkey.",
+    "story.p2": "A bone marrow transplant is planned for her recovery. The operation will be carried out by Dr. Akif at Medical Park Hospital in Antalya, Turkey.",
     "story.h3": "How to help",
     "story.p3": "On this difficult road the family needs the financial and moral support of kind people. Those who cannot donate can still help by sharing this page so that it reaches more kind-hearted people.",
 
